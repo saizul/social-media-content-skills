@@ -1,0 +1,29 @@
+{
+  "name": "social-media-content-skills",
+  "displayName": "Social Media Content Skills",
+  "version": "0.1.0",
+  "description": "Agent Skills that help Claude Code and Codex plan and write social media content in Bangla and English: build a balanced monthly content calendar (CSV, Markdown, JSON) with Bangladesh dates, write and lint Facebook, Instagram, LinkedIn and TikTok/Reels posts against platform limits and truncation points, generate hook and caption variants for A/B tests, research and size hashtag sets, repurpose a blog post into carousels, LinkedIn posts and video scripts, and review post performance from Meta Business Suite, LinkedIn and TikTok CSV exports.",
+  "author": {
+    "name": "Saizul Amin",
+    "url": "https://saizul.com/"
+  },
+  "homepage": "https://github.com/saizul/social-media-content-skills",
+  "repository": "https://github.com/saizul/social-media-content-skills",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "content-calendar",
+    "instagram",
+    "facebook",
+    "linkedin",
+    "tiktok",
+    "reels",
+    "copywriting",
+    "hashtags",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "bangla",
+    "bangladesh"
+  ]
+}

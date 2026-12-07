@@ -1,0 +1,10 @@
+#DhakaFood,2.1M
+#dhakafood,2100000
+#homebakerdhaka,12k
+#ঢাকার_খাবার,85000
+#cakeBD,340k
+#food,500M
+#mirpur bakery
+#2026
+#eid!sale
+#ExampleBakery

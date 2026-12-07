@@ -1,0 +1,40 @@
+{
+  "name": "social-media-content-skills",
+  "description": "Agent Skills for social media content in Bangla and English: monthly content calendars, platform-specific posts and short video scripts, hook and caption variants, hashtag research, blog repurposing and performance review from exported CSVs.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://saizul.com/"
+  },
+  "plugins": [
+    {
+      "name": "social-media-content-skills",
+      "source": "./",
+      "description": "Agent Skills that help Claude Code and Codex plan and write social media content in Bangla and English: build a balanced monthly content calendar (CSV, Markdown, JSON) with Bangladesh dates, write and lint Facebook, Instagram, LinkedIn and TikTok/Reels posts against platform limits and truncation points, generate hook and caption variants for A/B tests, research and size hashtag sets, repurpose a blog post into carousels, LinkedIn posts and video scripts, and review post performance from Meta Business Suite, LinkedIn and TikTok CSV exports.",
+      "category": "productivity",
+      "tags": [
+        "social-media",
+        "content-calendar",
+        "instagram",
+        "facebook",
+        "linkedin",
+        "tiktok",
+        "reels",
+        "copywriting",
+        "hashtags",
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "bangla",
+        "bangladesh"
+      ],
+      "skills": [
+        "./skills/social-content-calendar",
+        "./skills/social-post-writer",
+        "./skills/social-hooks-captions",
+        "./skills/social-hashtag-research",
+        "./skills/social-repurpose-blog",
+        "./skills/social-performance-review"
+      ]
+    }
+  ]
+}
